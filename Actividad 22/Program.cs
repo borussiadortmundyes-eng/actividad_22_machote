@@ -127,6 +127,17 @@ class Atajos
 
         return valor;
     }
+    static public string Validar_string (string mensaje,string dato,int n)
+    {
+        string valor;   
+        Console.WriteLine(mensaje);
+        valor = Console.ReadLine();
+        if(string.IsNullOrEmpty(valor)&& valor.Length>n)
+        {
+            Console.WriteLine("el valor no se puede guardar ya "+dato+"no es vaido"
+        }
+
+    }
     static public int Opcion (params string[]mensaje)
     {
         int opcion = 0;
